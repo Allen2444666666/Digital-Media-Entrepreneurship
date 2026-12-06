@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic research questionnaire">
+<title>Research Questionnaire | Media & Digital Entrepreneurship</title>
+<style>
+:root{--navy:#12243a;--blue:#2457a6;--pale:#edf3fb;--ink:#202b38;--muted:#667487;--line:#dce3ec;--bg:#f4f7fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,#10243d,#2457a6);color:white;padding:34px 18px 42px}
+.hero{max-width:900px;margin:auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:700;opacity:.8}
+h1{font-size:clamp(1.65rem,4vw,2.45rem);line-height:1.18;margin:12px 0}
+.subtitle{opacity:.9;max-width:760px}
+main{max-width:900px;margin:-20px auto 50px;padding:0 16px}
+.intro,.survey-section,.finish{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 8px 24px #172b4608}
+.intro h2{margin-top:0;color:var(--navy)}
+.progress-wrap{position:sticky;top:0;background:#f4f7fbee;backdrop-filter:blur(8px);padding:12px 0;z-index:5}
+.progress-meta{display:flex;justify-content:space-between;font-size:.86rem;color:var(--muted);margin-bottom:7px}
+progress{width:100%;height:9px;border:0;border-radius:20px;overflow:hidden}
+progress::-webkit-progress-bar{background:#dfe7f1}
+progress::-webkit-progress-value{background:var(--blue);border-radius:20px}
+.section-heading{border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:14px}
+.section-heading span{color:var(--blue);font-size:.72rem;font-weight:800;letter-spacing:.12em}
+.section-heading h2{margin:3px 0 0;color:var(--navy);font-size:1.35rem}
+.instruction{color:var(--muted);margin:0 0 18px}
+.question{border:0;border-bottom:1px solid #edf0f4;padding:0 0 20px;margin:0 0 20px;min-width:0}
+.question:last-child{border-bottom:0;margin-bottom:0}
+.question legend{font-weight:650;padding:0 0 12px;width:100%}
+.q-number{color:var(--blue);margin-right:5px}
+.choice-list{display:grid;gap:9px}
+.likert-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.choice{display:flex;align-items:flex-start;gap:9px;border:1px solid var(--line);border-radius:10px;padding:10px 11px;cursor:pointer;font-size:.91rem;min-height:44px}
+.choice:has(input:checked){border-color:var(--blue);background:var(--pale)}
+input[type=radio]{accent-color:var(--blue);margin-top:4px;flex-shrink:0}
+.other-input{min-width:0;flex:1;border:0;border-bottom:1px solid #aab7c8;padding:4px;background:transparent;font:inherit}
+.respondent-details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;box-shadow:0 8px 24px #172b4608}
+.respondent-details h2{margin:0 0 14px;color:var(--navy);font-size:1.25rem}
+.form-field{display:grid;gap:6px;margin:0 0 14px}
+.form-field:last-child{margin-bottom:0}
+.form-field label{font-weight:650}
+.form-field input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.form-field input:focus{outline:2px solid #9db8e7;outline-offset:2px}
+textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;resize:vertical;min-height:100px}
+textarea:focus,.other-input:focus{outline:2px solid #9db8e7;outline-offset:2px}
+.actions{display:flex;gap:10px;justify-content:space-between;margin:18px 0}
+.btn{border:0;border-radius:10px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer}
+.primary{background:var(--blue);color:white}
+.secondary{background:#e7edf5;color:var(--navy)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.note{font-size:.88rem;color:var(--muted)}
+.finish{text-align:center}
+.finish h2{color:var(--navy)}
+footer{text-align:center;color:var(--muted);font-size:.82rem;padding:10px 18px 34px}
+.hidden{display:none!important}
+@media(max-width:650px){
+.intro,.survey-section,.finish{padding:18px}
+.likert-grid{grid-template-columns:1fr 1fr}
+.likert-grid .choice:last-child{grid-column:1/-1}
+.actions .btn{flex:1}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="hero">
+<div class="eyebrow">Academic research questionnaire</div>
+<h1>Media and Digital Entrepreneurship Prospects for Journalism and Media Studies Graduates in Bayelsa State</h1>
+<p class="subtitle">Your responses will be treated with confidentiality and used strictly for academic purposes.</p>
+</div>
+</header>
+<main>
+<div class="intro">
+<h2>Dear Respondent,</h2>
+<p>I am conducting this study to examine the media and digital entrepreneurship prospects for Journalism and Media Studies graduates in Bayelsa State. The study seeks to identify available digital media business opportunities, assess the level of academic preparation, examine the skills required, identify the challenges facing digital media entrepreneurs, and suggest strategies for improving their prospects.</p>
+<p>The information provided will be used strictly for academic purposes. You are kindly requested to answer the questions honestly. Your responses will be treated with confidentiality.</p>
+<p>Thank you for your cooperation.</p>
+<p class="note"><strong>Instructions:</strong> Please answer all questions. For Sections B–F, select one response for each statement: SA = Strongly Agree, A = Agree, U = Undecided, D = Disagree, SD = Strongly Disagree.</p>
+</div>
+<div class="progress-wrap">
+<div class="progress-meta">
+<span id="progressLabel">Section 1 of 7</span>
+<span id="progressPercent">0% completed</span>
+</div>
+<progress id="progress" max="100" value="0"></progress>
+</div>
+<form id="surveyForm" action="https://formsubmit.co/ogbiruopreciousss@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New questionnaire response — Media and Digital Entrepreneurship">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div class="respondent-details">
+<h2>Respondent Information</h2>
+<div class="form-field">
+<label for="respondentName">Full Name</label>
+<input id="respondentName" type="text" name="respondent_name" placeholder="Enter your full name" autocomplete="name" required>
+</div>
+<div class="form-field">
+<label for="respondentEmail">Email Address</label>
+<input id="respondentEmail" type="email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+</div>
+</div>
+<div id="questions"></div>
+<div class="actions">
+<button type="button" class="btn secondary" id="prevBtn">Previous</button>
+<button type="button" class="btn primary" id="nextBtn">Next section</button>
+<button type="submit" class="btn primary hidden" id="submitBtn">Submit questionnaire</button>
+</div>
+<p class="note">By submitting, you are sending your answers to the researcher by email. Do not include information you do not wish to share.</p>
+</form>
+<div class="finish hidden" id="done">
+<h2>Thank you for your participation.</h2>
+<p>Your questionnaire has been submitted. You may now close this page.</p>
+</div>
+</main>
+<footer>Research questionnaire · Bayelsa State</footer>
+<script>
+const data=[
+{
+"title":"RESPONDENTS’ BIO-DATA",
+"instruction":"Please tick (✓) the option that best represents your answer.",
+"questions":[
+{"q":"Gender:","type":"choice","options":["Male","Female"]},
+{"q":"Age:","type":"choice","options":["Below 20 years","20–25 years","26–30 years","31–35 years","36 years and above"]},
+{"q":"Educational Qualification:","type":"other","options":["ND/NCE","HND/B.Sc.","M.Sc./M.A.","Other"]},
+{"q":"Professional Status:","type":"choice","options":["Journalism and Media Studies Student","Journalism and Media Studies Graduate","Lecturer/Media Educator","Practising Journalist/Broadcaster","Independent Digital Content Creator/Online Publisher"]},
+{"q":"Years of Experience in Journalism/Media Practice (where applicable):","type":"choice","options":["Below 1 year","1–5 years","6–10 years","11 years and above","Not applicable"]}
+]
+},
+{
+"title":"DIGITAL MEDIA BUSINESS OPPORTUNITIES",
+"instruction":"Instruction: Please indicate the extent to which you agree or disagree with each statement.",
+"questions":[
+{"q":"Journalism and Media Studies graduates can establish independent online news platforms as a means of entrepreneurship.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Podcasting and online radio programmes provide business opportunities for media graduates in Bayelsa State.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Social media content creation offers opportunities for graduates to generate income independently.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Blogging and online publishing can serve as profitable business ventures for media graduates.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Digital advertising and sponsored content provide opportunities for generating revenue through online media platforms.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"YouTube and other video-sharing platforms create opportunities for media graduates to establish digital businesses.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"There is a growing demand for locally relevant digital media content in Bayelsa State.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Digital media entrepreneurship provides an alternative to traditional employment for Journalism and Media Studies graduates.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]}
+]
+},
+{"title":"ACADEMIC PREPARATION AND TRAINING","instruction":"","questions":[
+{"q":"The Journalism and Media Studies curriculum provides adequate knowledge of digital media entrepreneurship.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Students receive sufficient practical training in digital content creation during their academic programme.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"The academic programme exposes students to different methods of monetising digital media content.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Students are adequately trained in digital marketing and online audience development.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"The programme provides practical knowledge of how to establish and manage digital media businesses.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Students are exposed to the use of digital tools and technologies relevant to modern media practice.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"The practical training provided by institutions prepares graduates for entrepreneurship in the digital media industry.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"More attention should be given to digital entrepreneurship in Journalism and Media Studies programmes.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]}
+]},
+{"title":"DIGITAL AND ENTREPRENEURIAL SKILLS REQUIRED","instruction":"","questions":[
+{"q":"Digital content creation and editing skills are essential for operating a successful digital media business.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Social media management skills are necessary for building and maintaining an online audience.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Knowledge of Search Engine Optimisation (SEO) is important for improving the visibility of digital media content.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Digital advertising and online monetisation skills are necessary for generating income from digital media ventures.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Financial and basic business management skills are important for sustaining digital media businesses.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Audience engagement and analytics skills are necessary for understanding the needs and interests of online audiences.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Technical skills in audio, video production and graphic design are important for digital media entrepreneurship.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Entrepreneurial creativity and innovation are necessary for identifying and developing digital media business opportunities.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]}
+]},
+{"title":"CHALLENGES FACING DIGITAL MEDIA ENTREPRENEURS","instruction":"","questions":[
+{"q":"High internet data costs make it difficult to establish and operate digital media businesses in Bayelsa State.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Unstable electricity supply affects the effective operation of digital media ventures.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Lack of start-up capital discourages Journalism and Media Studies graduates from establishing digital media businesses.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Limited access to modern digital equipment affects the quality of content produced by digital media entrepreneurs.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Limited advertising opportunities make it difficult for independent digital media businesses to generate sufficient income.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Changes in social media algorithms and platform policies create difficulties for digital media entrepreneurs.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Inadequate practical entrepreneurship training affects graduates’ ability to manage digital media businesses.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Competition from established media organisations and other content creators makes it difficult for new digital media businesses to grow.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]}
+]},
+{"title":"STRATEGIES FOR IMPROVING DIGITAL MEDIA ENTREPRENEURSHIP PROSPECTS","instruction":"","questions":[
+{"q":"Journalism and Media Studies institutions should include practical digital entrepreneurship courses in their curriculum.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Students should receive regular training in digital content creation, marketing and online monetisation.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Government and private organisations should provide start-up grants and financial support for young digital media entrepreneurs.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Universities should establish digital media innovation centres and business incubation programmes.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Partnerships between academic institutions, media organisations and technology companies should be encouraged.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Access to affordable internet services and reliable electricity should be improved to support digital media businesses.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Experienced media professionals and successful digital entrepreneurs should mentor Journalism and Media Studies students and graduates.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]},
+{"q":"Graduates should be encouraged to develop independent digital media platforms and explore different sources of online revenue.","type":"likert","options":["Strongly Agree (SA)","Agree (A)","Undecided (U)","Disagree (D)","Strongly Disagree (SD)"]}
+]},
+{"title":"OPEN-ENDED QUESTIONS","instruction":"Please answer the following questions in your own words.","questions":[
+{"q":"In your opinion, what digital media business opportunities are available to Journalism and Media Studies graduates in Bayelsa State?","type":"text","options":[]},
+{"q":"How well do you think the current Journalism and Media Studies curriculum prepares graduates for digital media entrepreneurship?","type":"text","options":[]},
+{"q":"What practical digital and entrepreneurial skills do you consider most important for graduates who want to establish digital media businesses?","type":"text","options":[]},
+{"q":"What major challenges do you think Journalism and Media Studies graduates face when attempting to establish and operate digital media businesses in Bayelsa State?","type":"text","options":[]},
+{"q":"What measures would you recommend to improve digital media entrepreneurship prospects for Journalism and Media Studies graduates in Bayelsa State?","type":"text","options":[]}
+]}
+];
+const root=document.getElementById('questions');
+let number=0;
+
+data.forEach((section,si)=>{
+const box=document.createElement('section');
+box.className='survey-section';
+box.dataset.section=si;
+
+const heading=document.createElement('div');
+heading.className='section-heading';
+heading.innerHTML=`<span>SECTION ${String.fromCharCode(65+si)}</span><h2></h2>`;
+heading.querySelector('h2').textContent=section.title;
+box.append(heading);
+
+if(section.instruction){
+const p=document.createElement('p');
+p.className='instruction';
+p.textContent=section.instruction;
+box.append(p);
+}
+
+section.questions.forEach(item=>{
+number++;
+
+const fs=document.createElement('fieldset');
+fs.className='question';
+
+const legend=document.createElement('legend');
+const n=document.createElement('span');
+n.className='q-number';
+n.textContent=number+'.';
+
+legend.append(n,document.createTextNode(' '+item.q));
+fs.append(legend);
+
+if(item.type==='text'){
+const area=document.createElement('textarea');
+area.name='q'+number;
+area.rows=4;
+area.required=true;
+area.placeholder='Type your answer here...';
+fs.append(area);
+}else{
+const choices=document.createElement('div');
+choices.className=item.type==='likert'?'likert-grid':'choice-list';
+
+item.options.forEach(option=>{
+const label=document.createElement('label');
+label.className='choice';
+
+const input=document.createElement('input');
+input.type='radio';
+input.name='q'+number;
+input.value=option;
+input.required=true;
+
+const span=document.createElement('span');
+span.textContent=option==='Other'?'Other:':option;
+
+label.append(input,span);
+
+if(option==='Other'){
+const other=document.createElement('input');
+other.className='other-input';
+other.type='text';
+other.name='q'+number+'_other';
+other.placeholder='Please specify';
+label.append(other);
+}
+
+choices.append(label);
+});
+
+fs.append(choices);
+}
+
+box.append(fs);
+});
+
+root.append(box);
+});
+
+const sections=[...document.querySelectorAll('.survey-section')];
+const form=document.getElementById('surveyForm');
+let current=0;
+
+const prev=document.getElementById('prevBtn');
+const next=document.getElementById('nextBtn');
+const submit=document.getElementById('submitBtn');
+
+function updateProgress(){
+const fields=form.querySelectorAll('fieldset');
+let answered=0;
+
+fields.forEach(fs=>{
+const radios=fs.querySelectorAll('input[type=radio]');
+const area=fs.querySelector('textarea');
+
+if((radios.length&&[...radios].some(r=>r.checked))||(area&&area.value.trim())){
+answered++;
+}
+});
+
+const pct=Math.round(answered/fields.length*100);
+
+document.getElementById('progress').value=pct;
+document.getElementById('progressPercent').textContent=pct+'% completed';
+}
+
+function showSection(i){
+current=i;
+
+sections.forEach((s,n)=>{
+s.classList.toggle('hidden',n!==i);
+});
+
+prev.disabled=i===0;
+next.classList.toggle('hidden',i===sections.length-1);
+submit.classList.toggle('hidden',i!==sections.length-1);
+
+document.getElementById('progressLabel').textContent=`Section ${i+1} of ${sections.length}`;
+
+updateProgress();
+
+window.scrollTo({
+top:0,
+behavior:'smooth'
+});
+}
+
+function validateSection(){
+for(const fs of sections[current].querySelectorAll('fieldset')){
+
+const radios=fs.querySelectorAll('input[type=radio]');
+const area=fs.querySelector('textarea');
+
+if(radios.length&&![...radios].some(r=>r.checked)){
+fs.scrollIntoView({
+behavior:'smooth',
+block:'center'
+});
+
+alert('Please answer every question in this section before continuing.');
+return false;
+}
+
+if(area&&!area.value.trim()){
+area.focus();
+alert('Please answer every question in this section before continuing.');
+return false;
+}
+
+}
+
+return true;
+}
+
+next.addEventListener('click',()=>{
+if(validateSection()){
+showSection(current+1);
+}
+});
+
+prev.addEventListener('click',()=>{
+showSection(current-1);
+});
+
+form.addEventListener('change',updateProgress);
+form.addEventListener('input',updateProgress);
+
+form.addEventListener('submit',e=>{
+if(!validateSection()){
+e.preventDefault();
+return;
+}
+
+submit.disabled=true;
+submit.textContent='Submitting…';
+});
+
+showSection(0);
+</script>
+</body>
+</html>
